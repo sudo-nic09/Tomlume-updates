@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.7.3",
-  "apkUrl": "https://github.com/sudo-nic09/Tomlume-updates/releases/download/v1.7.3/Tomlume-1.7.3.apk",
-  "sha256": "120dcd3ede154f3513650924d4add9483c23132691530c6bb9ed3694ef3c0d08",
-  "notes": "Tomlume 1.7.3 - the summary screen keeps its reading position when switching tabs and returning."
+  "versionCode": 12,
+  "versionName": "1.7.4",
+  "apkUrl": "https://github.com/sudo-nic09/Tomlume-updates/releases/download/v1.7.4/Tomlume-1.7.4.apk",
+  "sha256": "4accb93428a65c014d9ccefd827273fbbe3877d6a196082171077c8b59c779df",
+  "notes": "Tomlume 1.7.4 - more reliable summary position restore on tab switches, and fixed copy/share/download actions to work on device, including the summary selection toolbar."
 }
